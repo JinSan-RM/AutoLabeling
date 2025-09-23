@@ -1,0 +1,97 @@
+# YOLOv11 학습을 위한 필수 패키지
+
+# 핵심 딥러닝 프레임워크
+torch>=1.8.0                    # PyTorch (CUDA 버전 권장)
+torchvision>=0.9.0              # 컴퓨터 비전 유틸리티
+ultralytics>=8.0.0              # YOLOv11 공식 라이브러리
+
+# 데이터 처리 및 수치 계산
+numpy>=1.21.0                   # 수치 계산
+opencv-python>=4.5.0            # 이미지 처리
+Pillow>=8.0.0                   # 이미지 처리
+pandas>=1.3.0                   # 데이터 분석
+matplotlib>=3.3.0               # 시각화
+seaborn>=0.11.0                 # 고급 시각화
+
+# 하이퍼파라미터 튜닝
+optuna>=3.0.0                   # 베이지안 최적화
+scikit-learn>=1.0.0             # 머신러닝 유틸리티
+
+# 실험 추적 및 로깅 (선택사항)
+wandb>=0.12.0                   # Weights & Biases
+tensorboard>=2.8.0              # TensorBoard
+mlflow>=1.20.0                  # MLflow
+
+# 웹 프레임워크 (기존 API 서버용)
+fastapi>=0.68.0                 # FastAPI
+uvicorn[standard]>=0.15.0       # ASGI 서버
+aiofiles>=0.7.0                 # 비동기 파일 처리
+
+# 유틸리티
+PyYAML>=6.0                     # YAML 파일 처리
+tqdm>=4.62.0                    # 진행률 표시
+psutil>=5.8.0                   # 시스템 리소스 모니터링
+requests>=2.26.0                # HTTP 요청
+
+# 이미지 처리 및 증강
+albumentations>=1.0.0           # 고급 데이터 증강
+imgaug>=0.4.0                   # 이미지 증강
+
+# 성능 최적화
+numba>=0.56.0                   # JIT 컴파일
+cython>=0.29.0                  # C 확장
+
+# 개발 도구
+jupyter>=1.0.0                  # Jupyter Notebook
+ipywidgets>=7.6.0               # Jupyter 위젯
+black>=21.0.0                   # 코드 포맷터
+flake8>=3.9.0                   # 코드 린터
+
+# 분산 훈련 (선택사항)
+# accelerate>=0.12.0            # Hugging Face Accelerate
+# deepspeed>=0.6.0              # Microsoft DeepSpeed
+
+# GPU 메모리 최적화 (선택사항)
+# apex                          # NVIDIA Apex (수동 설치 필요)
+
+# 클라우드 저장소 (선택사항)
+# boto3>=1.20.0                 # AWS S3
+# google-cloud-storage>=2.0.0   # Google Cloud Storage
+# azure-storage-blob>=12.0.0    # Azure Blob Storage
+
+# 알림 서비스 (선택사항)
+# slack-sdk>=3.15.0             # Slack 알림
+# discord.py>=2.0.0             # Discord 알림
+
+# 데이터베이스 (선택사항)
+# sqlalchemy>=1.4.0             # SQL 데이터베이스
+# pymongo>=4.0.0                # MongoDB
+
+# 스케줄링 (선택사항)
+# schedule>=1.1.0               # 작업 스케줄링
+# celery>=5.2.0                 # 분산 작업 큐
+
+# ==== 설치 순서 권장사항 ====
+# 1. PyTorch 먼저 설치 (CUDA 버전):
+#    pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
+#
+# 2. 나머지 패키지 설치:
+#    pip install -r requirements.txt
+#
+# 3. GPU 확인:
+#    python -c "import torch; print(torch.cuda.is_available())"
+
+# ==== 최소 요구사항 (경량 설치) ====
+# torch>=1.8.0
+# ultralytics>=8.0.0
+# opencv-python>=4.5.0
+# numpy>=1.21.0
+# PyYAML>=6.0
+# tqdm>=4.62.0
+
+# ==== 권장 시스템 사양 ====
+# - Python 3.8+
+# - CUDA 11.8+ (GPU 사용 시)
+# - RAM 16GB+
+# - VRAM 8GB+ (GTX 1080Ti, RTX 3070 이상)
+# - SSD 저장공간 50GB+
